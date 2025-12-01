@@ -1,6 +1,11 @@
-
+##########
+print("⚠️ EDUCATIONAL USE ONLY")
+print("Unauthorized use of this tool is illegal.")
+print("Use only on files you own or have permission to test.\n")
+###########
 
 print("hi! There from:")#for cool creation go to:https://patorjk.com/software/taag/
+
 print("""
       ___           ___           ___           ___           ___            ___   
     /\__\         /\  \         /\__\         /\  \         /\  \          /\  \  
